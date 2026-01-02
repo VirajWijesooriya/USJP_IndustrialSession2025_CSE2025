@@ -28,7 +28,7 @@ namespace USJP_IndustrialSesstion_2025_II.Learning.Tests
             _driver?.Dispose();
         }
 
-        [Test]
+        [TestCase(TestName = "TC001_1 - Text Input - Verificaiton of the page")]
         public void AllTextInputPageElementsShouldBeVisible()
         {
             // Navigate to TextInput page
